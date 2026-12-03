@@ -2,6 +2,7 @@
    Loaded with <script defer src="assets/analytics.js"></script>. Filled in by website-kit init
    from kit.config.json (posthog.key and posthog.host). Do not edit the two lines below by hand.
 
+   It asks first, in a pop-up in the middle of the page over a greyed page, and records nothing until the visitor presses OK.
    It never records a visitor's screen (no session recordings). What it records (names only, never what a visitor types):
      $pageview and $pageleave (PostHog does these), scroll_depth (25, 50, 75, 100 percent),
      booking_clicked, payment_clicked (which button, from data-utm-button), outbound_click, faq_opened.
@@ -35,7 +36,8 @@
       var props = firstTouch();
       props.button = a.getAttribute('data-utm-button') || buttonOf(href) || a.id || '';
       props.path = location.pathname;
-      if (kind === 'book') ph.capture('booking_clicked', props);
+      // Sent at once, not with the next batch: the booking page opens in a new tab, and a visitor may close this one.
+      if (kind === 'book') ph.capture('booking_clicked', props, { send_instantly: true });
       else if (kind === 'pay') ph.capture('payment_clicked', props);
       else if (/^https?:/i.test(href) && href.indexOf(location.host) === -1) { props.href = href.split('?')[0]; ph.capture('outbound_click', props); }
     }, true);
@@ -82,22 +84,45 @@
     document.head.appendChild(s);
   }
 
+  // Oren, 2026-12-03 (the live run on staging): the choice is a pop-up in the middle of the page, over a greyed page,
+  // so a visitor sees it before anything else. "No thanks" and "OK" are the same size, side by side: saying no is as
+  // easy as saying yes. The page behind does not scroll until the visitor chooses.
   function banner() {
+    var shade = document.createElement('div');
+    shade.setAttribute('data-consent', 'shade');
+    shade.style.cssText = 'position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(17,17,17,.6)';
     var b = document.createElement('div');
     b.setAttribute('role', 'dialog');
-    b.setAttribute('aria-label', 'Visit counting');
-    b.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:14px 16px;background:#fff;color:#111;border-top:1px solid #ccc;font:16px/1.4 system-ui,sans-serif';
-    b.innerHTML = '<span>We count visits to this page to see what works. Nothing you type is recorded. <a href="privacy.html">Privacy notice</a></span>' +
-      '<span><button type="button" data-c="no" style="min-height:44px;padding:0 16px;margin-right:8px">No thanks</button>' +
-      '<button type="button" data-c="yes" style="min-height:44px;padding:0 16px;font-weight:600">OK</button></span>';
+    b.setAttribute('aria-modal', 'true');
+    b.setAttribute('aria-labelledby', 'consent-title');
+    b.style.cssText = 'box-sizing:border-box;width:100%;max-width:440px;padding:24px;border-radius:12px;background:#fff;color:#111;box-shadow:0 12px 40px rgba(0,0,0,.35);font:16px/1.5 system-ui,sans-serif;text-align:center';
+    b.innerHTML = '<p id="consent-title" style="margin:0 0 8px;font-size:20px;font-weight:700">May we count your visit?</p>' +
+      '<p style="margin:0 0 20px">We count visits to this page to see what works. Nothing you type is recorded. <a href="privacy.html">Privacy notice</a></p>' +
+      '<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">' +
+      '<button type="button" data-c="no" style="flex:1 1 140px;min-height:48px;padding:0 16px;border:1px solid #111;border-radius:8px;background:#fff;color:#111;font:inherit;font-weight:600;cursor:pointer">No thanks</button>' +
+      '<button type="button" data-c="yes" style="flex:1 1 140px;min-height:48px;padding:0 16px;border:1px solid #111;border-radius:8px;background:#111;color:#fff;font:inherit;font-weight:600;cursor:pointer">OK</button></div>';
+    var overflow = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = 'hidden';
     b.addEventListener('click', function (e) {
       var c = e.target.getAttribute && e.target.getAttribute('data-c');
       if (!c) return;
       setConsent(c === 'yes' ? 'granted' : 'denied');
-      b.remove();
+      shade.remove();
+      document.documentElement.style.overflow = overflow;
       if (c === 'yes') load();
     });
-    document.body.appendChild(b);
+    // Keep the keyboard inside the pop-up until the visitor chooses.
+    b.addEventListener('keydown', function (e) {
+      if (e.key !== 'Tab') return;
+      var f = b.querySelectorAll('a, button');
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+    shade.appendChild(b);
+    document.body.appendChild(shade);
+    var no = b.querySelector('[data-c="no"]');
+    if (no) no.focus();
   }
 
   // "Visit counting choice" in the footer: forget the answer and ask again.
