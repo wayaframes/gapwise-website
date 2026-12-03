@@ -1,20 +1,19 @@
 {
   "name": "Gapwise",
   "url": "https://wayaframes.github.io/gapwise-website/",
-  "description": "When a patient cancels, you send the slot to Gapwise and waiting patients are texted until one takes it. $149 per practice per month, no contract.",
+  "description": "Gapwise texts your waiting patients when someone cancels, until one takes the slot. For independent dental practices, $149 a month, no contract.",
   "audience": "Independent dental practices",
   "offer": {
     "price": 149,
     "currency": "USD",
     "period": "month",
     "terms": "Month to month, no contract, no setup fee.",
-    "description": "Texts the waiting patients when a patient cancels, until one takes the slot."
+    "description": "Texts your waiting patients when a patient cancels, until one takes the slot."
   },
   "booking": {
-    "url": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true"
-  },
-  "payment": {
-    "url": "https://wayaframes.github.io/gapwise-website/simulated.html"
+    "url": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true",
+    "button": "google",
+    "label": "Book a call"
   },
   "posthog": {
     "key": "phc_D6sEsVbEV2QjBJkjEvkFRqXMJAHYkWuzjSUbLAZXqVdu",
@@ -24,8 +23,8 @@
   "pages": [
     {
       "path": "/",
-      "title": "Gapwise: fill cancelled dental slots",
-      "description": "When a patient cancels, you send the slot to Gapwise and waiting patients are texted until one takes it. $149 per practice per month, no contract."
+      "title": "Gapwise: Keep your chairs full when patients cancel",
+      "description": "Gapwise texts your waiting patients when someone cancels, until one takes the slot. For independent dental practices, $149 a month, no contract."
     }
   ],
   "faqs": [
@@ -50,7 +49,157 @@
       "a": "Yes, whenever you want. It is month to month with no contract."
     }
   ],
-  "logo": "assets/logo.svg",
-  "image": "assets/share.png",
-  "favicon": "assets/favicon.png"
+  "logo": "assets/logo-2.svg",
+  "image": "assets/share-2.jpg",
+  "favicon": "assets/favicon-2.png",
+  "design": {
+    "name": "Gapwise",
+    "references": [
+      {
+        "site": "https://guanacastedentalcenter.com/",
+        "likes": [
+          "clean",
+          "large images",
+          "very inviting"
+        ],
+        "avoid": []
+      },
+      {
+        "site": "https://www.dentalcostarica.cr/en/",
+        "likes": [
+          "very clean"
+        ],
+        "avoid": [
+          "feels a bit dated"
+        ]
+      },
+      {
+        "site": "https://www.goodnessdental.com/",
+        "likes": [
+          "looks very modern"
+        ],
+        "avoid": [
+          "large amount of blue background; prefer more white background with blue accents"
+        ]
+      }
+    ],
+    "colors": {
+      "background": "#ffffff",
+      "surface": "#f2f7fb",
+      "surface_2": "#e3eff7",
+      "text": "#1b2b38",
+      "muted": "#526270",
+      "accent": "#0a6aa1",
+      "accent_hover": "#08578a",
+      "on_accent": "#ffffff",
+      "border": "#dde8f0",
+      "focus": "#0a6aa1"
+    },
+    "colors_dark": null,
+    "type": {
+      "heading": {
+        "family": "Plus Jakarta Sans",
+        "weight": 800,
+        "file": "assets/fonts/plus-jakarta-sans-latin.woff2",
+        "fallback": "system sans"
+      },
+      "body": {
+        "family": "Plus Jakarta Sans",
+        "weight": 400,
+        "file": "assets/fonts/plus-jakarta-sans-latin.woff2",
+        "fallback": "system sans"
+      },
+      "sizes": {
+        "h1": "clamp(2.5rem, 1.6rem + 4vw, 4.25rem)",
+        "h2": "clamp(2rem, 1.5rem + 2vw, 2.875rem)",
+        "h3": "1.25rem",
+        "body": "1.0625rem / 1.65"
+      }
+    },
+    "shape": {
+      "radius": 12,
+      "density": "airy",
+      "button": "solid ocean-blue main button with white text and a soft blue shadow, softly rounded",
+      "shadow": "0 1px 2px rgba(27,43,56,.04), 0 12px 32px rgba(45,95,128,.10)",
+      "shadow_lift": "0 2px 4px rgba(27,43,56,.05), 0 20px 44px rgba(45,95,128,.14)",
+      "section_spacing": "4.5rem on phones, 7rem from 48rem wide",
+      "max_width": "74rem"
+    },
+    "tone": [
+      "clean",
+      "modern",
+      "inviting"
+    ],
+    "copy": [
+      "mostly white page with pale blue bands and one blue accent for buttons and links",
+      "a large, inviting hero picture made for Gapwise",
+      "generous space between short sections",
+      "one main booking button, with the price right next to it"
+    ],
+    "do_not_copy": [
+      "No text, images, logos, icons or exact layouts from the reference sites. Only general patterns: colour feeling, type feeling, spacing, shape.",
+      "large areas of solid blue background",
+      "several competing accent colours, busy icons or a dated, cluttered feel"
+    ],
+    "imagery": {
+      "style": "photorealistic, natural morning sunlight, white walls, pale wood, pale blue accents; no recognisable faces",
+      "hero": "assets/img/hero-room-*.webp: full width on desktop behind the text (object-position 70% 50%), 4:3 under the text on phones",
+      "steps": "assets/img/step-cancel|step-text|step-taken-*.webp: 4:3 on top of each step card",
+      "who": "assets/img/who-desk-*.webp: 5:4 in a pale blue panel beside the text",
+      "closing": "assets/img/band-desk-*.webp: behind the closing section",
+      "note": "Mood pictures, made for the page; not a real customer's practice or a real patient."
+    },
+    "reference_layout": "Claude Design export gapwise-site.zip (2026-12-02); look only, its words are not used"
+  },
+  "email": "info@wayaframes.com",
+  "page": {
+    "h1": "Keep your chairs full when patients cancel.",
+    "lead": "When a patient cancels at an independent dental practice, the practice sends the empty slot to Gapwise. Gapwise texts the patients on the waiting list until one of them takes it. Gapwise costs $149 per practice per month, month to month, with no contract and no setup fee.",
+    "steps": [
+      {
+        "title": "A patient cancels",
+        "text": "Your practice sends us the cancelled slot."
+      },
+      {
+        "title": "We text the waiting patients",
+        "text": "We text the patients who are waiting, right away, and keep going until one takes it. We only text people who agreed to hear from your practice."
+      },
+      {
+        "title": "The first yes gets the slot",
+        "text": "You see every result. The front desk has nothing else to do."
+      }
+    ],
+    "eyebrow": "For independent dental practices",
+    "who": {
+      "title": "Who it is for",
+      "paragraphs": [
+        "Office managers and owner-dentists at independent practices with 1 to 4 dentists, starting in the Portland area.",
+        "Gapwise was started by Dara Whitfield, who spent six years at a dental front desk. It is built for the practice where the office manager also orders the gloves, not for chains. The aim is that the front-desk team can finish on time and the dentist can keep the practice independent."
+      ]
+    },
+    "limits": {
+      "title": "What Gapwise does not do",
+      "items": [
+        "It does not promise a filled chair. We promise to try, and to show you every result.",
+        "It does not text patients who have not agreed to hear from your practice. If we are not sure a patient agreed, we do not text them.",
+        "It does not sell or share patient details, and it keeps only what is needed to send one text.",
+        "It does not pressure a practice that says \"not now\".",
+        "It does not come with made-up numbers. We have no results to show you yet, and we will say so if we cannot show that something works."
+      ]
+    },
+    "price_points": [
+      "Month to month, no contract",
+      "No setup fee",
+      "Stop whenever you want"
+    ],
+    "final": {
+      "title": "Ready to try it at your practice?",
+      "text": "Book a 15-minute call. $149 per practice per month, no contract."
+    },
+    "price_note": "$149 per practice per month. Month to month, no contract, no setup fee.",
+    "price_unit": "per practice per month"
+  },
+  "footer": {
+    "note": "A simulated example from the Waya Experiment Platform. Gapwise is not a real product."
+  }
 }

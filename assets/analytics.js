@@ -28,18 +28,15 @@
 
   function wire(ph) {
     document.addEventListener('click', function (e) {
-      // A booking or pay button is anything marked data-cta: a link, or the wrapper round Google's scheduling button.
-      var a = e.target.closest ? (e.target.closest('[data-cta]') || e.target.closest('a')) : null;
+      var a = e.target.closest ? (e.target.closest('[data-cta]') || e.target.closest('a')) : null;   // a booking or pay button is anything marked data-cta: a link, or the wrapper round Google's scheduling button
       if (!a) return;
       var kind = a.getAttribute('data-cta');
       var href = a.getAttribute('href') || '';
       var props = firstTouch();
       props.button = a.getAttribute('data-utm-button') || buttonOf(href) || a.id || '';
       props.path = location.pathname;
-      // The visitor leaves the page right after these clicks, so send them at once instead of in the next batch.
-      var now = { send_instantly: true };
-      if (kind === 'book') ph.capture('booking_clicked', props, now);
-      else if (kind === 'pay') ph.capture('payment_clicked', props, now);
+      if (kind === 'book') ph.capture('booking_clicked', props);
+      else if (kind === 'pay') ph.capture('payment_clicked', props);
       else if (/^https?:/i.test(href) && href.indexOf(location.host) === -1) { props.href = href.split('?')[0]; ph.capture('outbound_click', props); }
     }, true);
 
@@ -90,7 +87,7 @@
     b.setAttribute('role', 'dialog');
     b.setAttribute('aria-label', 'Visit counting');
     b.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:14px 16px;background:#fff;color:#111;border-top:1px solid #ccc;font:16px/1.4 system-ui,sans-serif';
-    b.innerHTML = '<span>We count visits to this page to see what works. Nothing you type is recorded.</span>' +
+    b.innerHTML = '<span>We count visits to this page to see what works. Nothing you type is recorded. <a href="privacy.html">Privacy notice</a></span>' +
       '<span><button type="button" data-c="no" style="min-height:44px;padding:0 16px;margin-right:8px">No thanks</button>' +
       '<button type="button" data-c="yes" style="min-height:44px;padding:0 16px;font-weight:600">OK</button></span>';
     b.addEventListener('click', function (e) {
@@ -102,6 +99,14 @@
     });
     document.body.appendChild(b);
   }
+
+  // "Visit counting choice" in the footer: forget the answer and ask again.
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest ? e.target.closest('[data-consent-reset]') : null;
+    if (!t) return;
+    try { localStorage.removeItem(CONSENT_KEY); } catch (x) {}
+    location.reload();
+  });
 
   function start() {
     var c = getConsent();

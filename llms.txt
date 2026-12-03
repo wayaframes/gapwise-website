@@ -1,6 +1,6 @@
 # Gapwise
 
-> When a patient cancels, you send the slot to Gapwise and waiting patients are texted until one takes it. $149 per practice per month, no contract.
+> Gapwise texts your waiting patients when someone cancels, until one takes the slot. For independent dental practices, $149 a month, no contract.
 
 Who it is for: Independent dental practices
 
@@ -8,7 +8,7 @@ Price: $149 per month. Month to month, no contract, no setup fee.
 
 ## Pages
 
-- [Gapwise: fill cancelled dental slots](https://wayaframes.github.io/gapwise-website/): When a patient cancels, you send the slot to Gapwise and waiting patients are texted until one takes it. $149 per practice per month, no contract.
+- [Gapwise: Keep your chairs full when patients cancel](https://wayaframes.github.io/gapwise-website/): Gapwise texts your waiting patients when someone cancels, until one takes the slot. For independent dental practices, $149 a month, no contract.
 
 ## Common questions
 

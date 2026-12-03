@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gapwise: fill cancelled dental slots</title>
-  <meta name="description" content="When a patient cancels, you send the slot to Gapwise and waiting patients are texted until one takes it. $149 per practice per month, no contract.">
+  <title>Gapwise: Keep your chairs full when patients cancel</title>
+  <meta name="description" content="Gapwise texts your waiting patients when someone cancels, until one takes the slot. For independent dental practices, $149 a month, no contract.">
   <link rel="canonical" href="https://wayaframes.github.io/gapwise-website/">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gapwise">
-  <meta property="og:title" content="Gapwise: fill cancelled dental slots">
-  <meta property="og:description" content="When a patient cancels, you send the slot to Gapwise and waiting patients are texted until one takes it. $149 per practice per month, no contract.">
+  <meta property="og:title" content="Gapwise: Keep your chairs full when patients cancel">
+  <meta property="og:description" content="Gapwise texts your waiting patients when someone cancels, until one takes the slot. For independent dental practices, $149 a month, no contract.">
   <meta property="og:url" content="https://wayaframes.github.io/gapwise-website/">
-  <meta property="og:image" content="https://wayaframes.github.io/gapwise-website/assets/share.png">
+  <meta property="og:image" content="https://wayaframes.github.io/gapwise-website/assets/share-2.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://wayaframes.github.io/gapwise-website/assets/share.png">
-  <meta name="twitter:title" content="Gapwise: fill cancelled dental slots">
-  <meta name="twitter:description" content="When a patient cancels, you send the slot to Gapwise and waiting patients are texted until one takes it. $149 per practice per month, no contract.">
-  <link rel="icon" href="assets/favicon.png">
+  <meta name="twitter:image" content="https://wayaframes.github.io/gapwise-website/assets/share-2.jpg">
+  <meta name="twitter:title" content="Gapwise: Keep your chairs full when patients cancel">
+  <meta name="twitter:description" content="Gapwise texts your waiting patients when someone cancels, until one takes the slot. For independent dental practices, $149 a month, no contract.">
+  <link rel="icon" href="assets/favicon-2.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -27,8 +27,9 @@
         "@id": "https://wayaframes.github.io/gapwise-website/#organization",
         "name": "Gapwise",
         "url": "https://wayaframes.github.io/gapwise-website/",
-        "description": "When a patient cancels, you send the slot to Gapwise and waiting patients are texted until one takes it. $149 per practice per month, no contract.",
-        "logo": "https://wayaframes.github.io/gapwise-website/assets/logo.svg"
+        "description": "Gapwise texts your waiting patients when someone cancels, until one takes the slot. For independent dental practices, $149 a month, no contract.",
+        "logo": "https://wayaframes.github.io/gapwise-website/assets/logo-2.svg",
+        "email": "info@wayaframes.com"
       },
       {
         "@type": "WebSite",
@@ -42,7 +43,7 @@
       {
         "@type": "Product",
         "name": "Gapwise",
-        "description": "Texts the waiting patients when a patient cancels, until one takes the slot.",
+        "description": "Texts your waiting patients when a patient cancels, until one takes the slot.",
         "brand": {
           "@id": "https://wayaframes.github.io/gapwise-website/#organization"
         },
@@ -108,7 +109,7 @@
   }
   </script>
   <link rel="stylesheet" href="assets/style.css">
-  <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://calendar.google.com/calendar/scheduling-button-script.css">
   <script defer src="assets/analytics.js"></script>
 </head>
 <body>
@@ -116,94 +117,122 @@
 
   <header class="site-header" id="top">
     <div class="container site-header__inner">
-      <a class="brand" href="#top" aria-label="Gapwise, back to the top">Gapwise</a>
-      <!-- Booking buttons: assets/booking.js turns each .book-slot into the Google Calendar scheduling button. The link inside is the fallback if Google's script is blocked. -->
-      <span class="book-slot" id="cta-nav-book" data-cta="book" data-utm-button="nav"><a class="book-slot__fallback button button--small" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true&utm_button=nav">Book an appointment</a></span>
+      <a class="brand" href="#top"><img class="brand__logo" src="assets/logo-2.svg" alt="Gapwise" width="177" height="30"></a>
+      <nav aria-label="Main"><ul class="site-nav"><li><a href="#how">How it works</a></li><li><a href="#price">Price</a></li><li><a href="#faq">Questions</a></li></ul></nav>
+      <span class="book-slot" id="cta-nav-book" data-cta="book" data-utm-button="nav"><a class="button button--primary button--small book-slot__fallback" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true&amp;utm_button=nav">Book a call</a></span>
     </div>
   </header>
 
   <main id="main">
 
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container">
-        <p class="eyebrow">For independent dental practices</p>
-        <h1 id="hero-title">Keep your chairs full when patients cancel.</h1>
-        <p class="lead">Send us the day's cancellation. We text the patients on your waiting list straight away, and the first to say yes gets the slot. The front desk does nothing else.</p>
-        <div class="cta-group">
-          <span class="book-slot" id="cta-hero-book" data-cta="book" data-utm-button="hero"><a class="book-slot__fallback button button--primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true&utm_button=hero">Book an appointment</a></span>
-          <a class="button button--secondary" id="cta-hero-pay" data-cta="pay" href="https://wayaframes.github.io/gapwise-website/simulated.html?utm_button=hero">Start now</a>
+      <div class="hero__media">
+        <picture>
+          <source media="(min-width: 60rem)" srcset="assets/img/hero-room-1200.webp 1200w, assets/img/hero-room-2000.webp 2000w" sizes="100vw" width="2000" height="1116">
+          <img src="assets/img/hero-room-phone-900.webp" width="900" height="675" alt="A bright, empty dental treatment room with a pale blue chair beside a sunny window" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">For independent dental practices</p>
+          <h1 id="hero-title">Keep your chairs full when patients cancel.</h1>
+          <p class="lead" data-kit="lead">When a patient cancels at an independent dental practice, the practice sends the empty slot to Gapwise. Gapwise texts the patients on the waiting list until one of them takes it. Gapwise costs $149 per practice per month, month to month, with no contract and no setup fee.</p>
+          <div class="hero__cta">
+            <span class="book-slot" id="cta-hero-book" data-cta="book" data-utm-button="hero"><a class="button button--primary book-slot__fallback" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true&amp;utm_button=hero">Book a call</a></span>
+          </div>
+          <p class="hero__note"><strong>$149 per practice per month.</strong> Month to month, no contract, no setup fee.</p>
         </div>
-        <p class="hero__note">$149 per practice per month. Month to month, no contract, no setup fee.</p>
       </div>
     </section>
 
-    <section class="section" id="how" aria-labelledby="how-title">
+    <section class="section section--band" id="how" aria-labelledby="how-title">
       <div class="container">
-        <h2 id="how-title">How it works</h2>
+        <div class="section__head section__head--center">
+          <h2 id="how-title">How it works</h2>
+        </div>
         <ol class="steps">
           <li class="step">
-            <span class="step__number" aria-hidden="true">1</span>
-            <h3 class="step__title">A patient cancels</h3>
-            <p>Your practice sends us the cancelled slot.</p>
+            <img class="step__img" src="assets/img/step-cancel-900.webp" srcset="assets/img/step-cancel-600.webp 600w, assets/img/step-cancel-900.webp 900w" sizes="(min-width: 52rem) 24rem, 100vw" width="900" height="675" alt="An open appointment book with one slot crossed out" loading="lazy">
+            <div class="step__body">
+              <span class="step__number" aria-hidden="true">1</span>
+              <h3 class="step__title">A patient cancels</h3>
+              <p>Your practice sends us the cancelled slot.</p>
+            </div>
           </li>
           <li class="step">
-            <span class="step__number" aria-hidden="true">2</span>
-            <h3 class="step__title">We text the waiting patients</h3>
-            <p>We text the patients who are waiting, right away, and keep going until one takes it. We only text people who agreed to hear from your practice.</p>
+            <img class="step__img" src="assets/img/step-text-900.webp" srcset="assets/img/step-text-600.webp 600w, assets/img/step-text-900.webp 900w" sizes="(min-width: 52rem) 24rem, 100vw" width="900" height="675" alt="A hand holding a phone showing a text that offers an earlier appointment" loading="lazy">
+            <div class="step__body">
+              <span class="step__number" aria-hidden="true">2</span>
+              <h3 class="step__title">We text the waiting patients</h3>
+              <p>We text the patients who are waiting, right away, and keep going until one takes it. We only text people who agreed to hear from your practice.</p>
+            </div>
           </li>
           <li class="step">
-            <span class="step__number" aria-hidden="true">3</span>
-            <h3 class="step__title">The first yes gets the slot</h3>
-            <p>You see every result. The front desk has nothing else to do.</p>
+            <img class="step__img" src="assets/img/step-taken-900.webp" srcset="assets/img/step-taken-600.webp 600w, assets/img/step-taken-900.webp 900w" sizes="(min-width: 52rem) 24rem, 100vw" width="900" height="675" alt="A patient settles into a dental chair as the hygienist adjusts the light" loading="lazy">
+            <div class="step__body">
+              <span class="step__number" aria-hidden="true">3</span>
+              <h3 class="step__title">The first yes gets the slot</h3>
+              <p>You see every result. The front desk has nothing else to do.</p>
+            </div>
           </li>
         </ol>
-        <p class="section-cta"><span class="book-slot" id="cta-how-book" data-cta="book" data-utm-button="how"><a class="book-slot__fallback button button--primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true&utm_button=how">Book an appointment</a></span></p>
+        <p class="section-cta"><span class="book-slot" id="cta-how-book" data-cta="book" data-utm-button="how"><a class="button button--primary book-slot__fallback" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true&amp;utm_button=how">Book a call</a></span></p>
       </div>
     </section>
 
-    <section class="section section--alt" id="who" aria-labelledby="who-title">
-      <div class="container">
-        <h2 id="who-title">Who it is for</h2>
-        <p>Office managers and owner-dentists at independent practices with 1 to 4 dentists, starting in the Portland area.</p>
-        <p>Gapwise was started by Dara Whitfield, who spent six years at a dental front desk. It is built for the practice where the office manager also orders the gloves, not for chains. The aim is that the front-desk team can finish on time and the dentist can keep the practice independent.</p>
+    <section class="section" id="who" aria-labelledby="who-title">
+      <div class="container who">
+        <div class="who__text">
+          <h2 id="who-title">Who it is for</h2>
+          <p>Office managers and owner-dentists at independent practices with 1 to 4 dentists, starting in the Portland area.</p>
+          <p>Gapwise was started by Dara Whitfield, who spent six years at a dental front desk. It is built for the practice where the office manager also orders the gloves, not for chains. The aim is that the front-desk team can finish on time and the dentist can keep the practice independent.</p>
+        </div>
+        <div class="panel">
+          <img src="assets/img/who-desk-1200.webp" srcset="assets/img/who-desk-800.webp 800w, assets/img/who-desk-1200.webp 1200w" sizes="(min-width: 56rem) 34rem, 100vw" width="1200" height="960" alt="A pale wood front desk with a phone and a small vase of flowers" loading="lazy">
+        </div>
       </div>
     </section>
 
-    <section class="section" id="limits" aria-labelledby="limits-title">
+    <section class="section" id="limits" aria-labelledby="limits-title" style="padding-top:0">
       <div class="container">
-        <h2 id="limits-title">What Gapwise does not do</h2>
-        <ul class="limits">
-          <li>It does not promise a filled chair. We promise to try, and to show you every result.</li>
-          <li>It does not text patients who have not agreed to hear from your practice. If we are not sure a patient agreed, we do not text them.</li>
-          <li>It does not sell or share patient details, and it keeps only what is needed to send one text.</li>
-          <li>It does not pressure a practice that says "not now".</li>
-          <li>It does not come with made-up numbers. We have no results to show you yet, and we will say so if we cannot show that something works.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section--alt" id="price" aria-labelledby="price-title">
-      <div class="container">
-        <h2 id="price-title">Price</h2>
-        <div class="price-card">
-          <p class="price-card__amount"><span class="price-card__figure">$149</span> per practice per month</p>
-          <ul class="price-card__terms">
-            <li>Month to month, no contract</li>
-            <li>No setup fee</li>
-            <li>Stop whenever you want</li>
-          </ul>
-          <div class="cta-group">
-            <a class="button button--primary" id="cta-price-pay" data-cta="pay" href="https://wayaframes.github.io/gapwise-website/simulated.html?utm_button=price">Start now</a>
-            <span class="book-slot" id="cta-price-book" data-cta="book" data-utm-button="price"><a class="book-slot__fallback button button--secondary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true&utm_button=price">Book an appointment</a></span>
+        <div class="limits">
+          <div>
+            <h2 id="limits-title">What Gapwise does not do</h2>
           </div>
+          <ul class="check-list check-list--limits">
+            <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#e3eff7"/><path d="M9 14h10" fill="none" stroke="#0a6aa1" stroke-width="2.4" stroke-linecap="round"/></svg><span>It does not promise a filled chair. We promise to try, and to show you every result.</span></li>
+            <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#e3eff7"/><path d="M9 14h10" fill="none" stroke="#0a6aa1" stroke-width="2.4" stroke-linecap="round"/></svg><span>It does not text patients who have not agreed to hear from your practice. If we are not sure a patient agreed, we do not text them.</span></li>
+            <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#e3eff7"/><path d="M9 14h10" fill="none" stroke="#0a6aa1" stroke-width="2.4" stroke-linecap="round"/></svg><span>It does not sell or share patient details, and it keeps only what is needed to send one text.</span></li>
+            <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#e3eff7"/><path d="M9 14h10" fill="none" stroke="#0a6aa1" stroke-width="2.4" stroke-linecap="round"/></svg><span>It does not pressure a practice that says &quot;not now&quot;.</span></li>
+            <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#e3eff7"/><path d="M9 14h10" fill="none" stroke="#0a6aa1" stroke-width="2.4" stroke-linecap="round"/></svg><span>It does not come with made-up numbers. We have no results to show you yet, and we will say so if we cannot show that something works.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band" id="price" aria-labelledby="price-title">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <h2 id="price-title">Price</h2>
+        </div>
+        <div class="price-card" data-kit="price">
+          <p class="price-card__amount"><span class="price-card__figure">$149</span><span class="price-card__unit">per practice per month</span></p>
+          <ul class="price-card__terms">
+            <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#e3eff7"/><path d="M8.5 14.5l3.6 3.6 7.4-8" fill="none" stroke="#0a6aa1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Month to month, no contract</span></li>
+            <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#e3eff7"/><path d="M8.5 14.5l3.6 3.6 7.4-8" fill="none" stroke="#0a6aa1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>No setup fee</span></li>
+            <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#e3eff7"/><path d="M8.5 14.5l3.6 3.6 7.4-8" fill="none" stroke="#0a6aa1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Stop whenever you want</span></li>
+          </ul>
+          <span class="book-slot" id="cta-price-book" data-cta="book" data-utm-button="price"><a class="button button--primary book-slot__fallback" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true&amp;utm_button=price">Book a call</a></span>
         </div>
       </div>
     </section>
 
     <section class="section" id="faq" aria-labelledby="faq-title">
       <div class="container">
-        <h2 id="faq-title">Questions about patients and texts</h2>
-        <div class="faq">
+        <div class="section__head section__head--center">
+          <h2 id="faq-title">Questions people ask</h2>
+        </div>
+        <div class="faq" data-kit="faq">
           <details class="faq__item">
             <summary>Which patients do you text?</summary>
             <p>Only people who agreed to hear from your practice. If we are not sure a patient agreed, we do not text them.</p>
@@ -228,13 +257,13 @@
       </div>
     </section>
 
-    <section class="section section--cta" id="final-cta" aria-labelledby="final-title">
-      <div class="container">
-        <h2 id="final-title">Ready to try it at your practice?</h2>
-        <p>Book a 15-minute call, or start now. $149 per practice per month, no contract.</p>
-        <div class="cta-group">
-          <span class="book-slot" id="cta-final-book" data-cta="book" data-utm-button="final_cta"><a class="book-slot__fallback button button--primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true&utm_button=final_cta">Book an appointment</a></span>
-          <a class="button button--secondary" id="cta-final-pay" data-cta="pay" href="https://wayaframes.github.io/gapwise-website/simulated.html?utm_button=final_cta">Start now</a>
+    <section class="closing" id="final-cta" aria-labelledby="final-title">
+      <img class="closing__img" src="assets/img/band-desk-1376.webp" srcset="assets/img/band-desk-900.webp 900w, assets/img/band-desk-1376.webp 1376w" sizes="100vw" width="1376" height="768" alt="" loading="lazy">
+      <div class="container closing__inner">
+        <div class="closing__text">
+          <h2 id="final-title">Ready to try it at your practice?</h2>
+          <p>Book a 15-minute call. $149 per practice per month, no contract.</p>
+          <span class="book-slot" id="cta-final-cta-book" data-cta="book" data-utm-button="final_cta"><a class="button button--primary book-slot__fallback" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true&amp;utm_button=final_cta">Book a call</a></span>
         </div>
       </div>
     </section>
@@ -243,8 +272,11 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p class="site-footer__links"><span class="book-slot" id="cta-footer-book" data-cta="book" data-utm-button="footer"><a class="book-slot__fallback" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true&utm_button=footer">Book an appointment</a></span></p>
-      <p class="site-footer__simulated">A simulated example from the Waya Experiment Platform. Gapwise is not a real product.</p>
+      <p class="site-footer__row"><span class="book-slot" id="cta-footer-book" data-cta="book" data-utm-button="footer"><a class="button button--secondary book-slot__fallback" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true&amp;utm_button=footer">Book a call</a></span>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:info@wayaframes.com">info@wayaframes.com</a>
+        <button type="button" class="linklike" data-consent-reset>Visit counting choice</button></p>
+      <p class="site-footer__note">&copy; 2026 Gapwise. A simulated example from the Waya Experiment Platform. Gapwise is not a real product.</p>
     </div>
   </footer>
 

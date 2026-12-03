@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 40" width="236" height="40" role="img" aria-label="Gapwise">
+  <g transform="translate(0 10)">
+    <g fill="none" stroke="#0a6aa1" stroke-width="2.4">
+      <rect x="1.2" y="1.2" width="10.6" height="17.6" rx="4"/>
+      <rect x="15.6" y="1.2" width="10.6" height="17.6" rx="4"/>
+      <rect x="44.2" y="1.2" width="10.6" height="17.6" rx="4"/>
+    </g>
+    <rect x="29" y="0" width="13" height="20" rx="5" fill="#0a6aa1"/>
+  </g>
+  <text x="68" y="29" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.6" fill="#0a6aa1">Gapwise</text>
+</svg>

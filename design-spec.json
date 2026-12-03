@@ -1,0 +1,99 @@
+{
+  "name": "Gapwise",
+  "references": [
+    {
+      "site": "https://guanacastedentalcenter.com/",
+      "likes": [
+        "clean",
+        "large images",
+        "very inviting"
+      ],
+      "avoid": []
+    },
+    {
+      "site": "https://www.dentalcostarica.cr/en/",
+      "likes": [
+        "very clean"
+      ],
+      "avoid": [
+        "feels a bit dated"
+      ]
+    },
+    {
+      "site": "https://www.goodnessdental.com/",
+      "likes": [
+        "looks very modern"
+      ],
+      "avoid": [
+        "large amount of blue background; prefer more white background with blue accents"
+      ]
+    }
+  ],
+  "colors": {
+    "background": "#ffffff",
+    "surface": "#f2f7fb",
+    "surface_2": "#e3eff7",
+    "text": "#1b2b38",
+    "muted": "#526270",
+    "accent": "#0a6aa1",
+    "accent_hover": "#08578a",
+    "on_accent": "#ffffff",
+    "border": "#dde8f0",
+    "focus": "#0a6aa1"
+  },
+  "colors_dark": null,
+  "type": {
+    "heading": {
+      "family": "Plus Jakarta Sans",
+      "weight": 800,
+      "file": "assets/fonts/plus-jakarta-sans-latin.woff2",
+      "fallback": "system sans"
+    },
+    "body": {
+      "family": "Plus Jakarta Sans",
+      "weight": 400,
+      "file": "assets/fonts/plus-jakarta-sans-latin.woff2",
+      "fallback": "system sans"
+    },
+    "sizes": {
+      "h1": "clamp(2.5rem, 1.6rem + 4vw, 4.25rem)",
+      "h2": "clamp(2rem, 1.5rem + 2vw, 2.875rem)",
+      "h3": "1.25rem",
+      "body": "1.0625rem / 1.65"
+    }
+  },
+  "shape": {
+    "radius": 12,
+    "density": "airy",
+    "button": "solid ocean-blue main button with white text and a soft blue shadow, softly rounded",
+    "shadow": "0 1px 2px rgba(27,43,56,.04), 0 12px 32px rgba(45,95,128,.10)",
+    "shadow_lift": "0 2px 4px rgba(27,43,56,.05), 0 20px 44px rgba(45,95,128,.14)",
+    "section_spacing": "4.5rem on phones, 7rem from 48rem wide",
+    "max_width": "74rem"
+  },
+  "tone": [
+    "clean",
+    "modern",
+    "inviting"
+  ],
+  "copy": [
+    "mostly white page with pale blue bands and one blue accent for buttons and links",
+    "a large, inviting hero picture made for Gapwise",
+    "generous space between short sections",
+    "one main booking button, with the price right next to it"
+  ],
+  "do_not_copy": [
+    "No text, images, logos, icons or exact layouts from the reference sites. Only general patterns: colour feeling, type feeling, spacing, shape.",
+    "large areas of solid blue background",
+    "several competing accent colours, busy icons or a dated, cluttered feel"
+  ],
+  "imagery": {
+    "style": "photorealistic, natural morning sunlight, white walls, pale wood, pale blue accents; no recognisable faces",
+    "hero": "assets/img/hero-room-*.webp: full width on desktop behind the text (object-position 70% 50%), 4:3 under the text on phones",
+    "steps": "assets/img/step-cancel|step-text|step-taken-*.webp: 4:3 on top of each step card",
+    "who": "assets/img/who-desk-*.webp: 5:4 in a pale blue panel beside the text",
+    "closing": "assets/img/band-desk-*.webp: behind the closing section",
+    "note": "Mood pictures, made for the page; not a real customer's practice or a real patient."
+  },
+  "reference_layout": "Claude Design export gapwise-site.zip (2026-12-02); look only, its words are not used"
+}
