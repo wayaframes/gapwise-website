@@ -230,16 +230,10 @@ p { margin: 0; }
 .prose ul { padding-left: 1.25rem; }
 .prose li + li { margin-top: .5rem; }
 
-/* Booking slots: Google's scheduling button takes the page's own button look (assets/booking.js copies the fallback's classes onto it). */
-.book-slot { display: inline-flex; }
 button.button { border: 0; cursor: pointer; }
 .button--secondary { min-height: 2.75rem; padding: .55rem 1.1rem; font-size: .9375rem; background: var(--white); color: var(--ocean); border: 1.5px solid var(--ocean); }
 button.button--secondary { border: 1.5px solid var(--ocean); }
 .button--secondary:hover { background: var(--mist); color: var(--ocean-hover); }
-.price-card .book-slot { display: flex; }
-.price-card .book-slot .button { width: 100%; }
-.closing .book-slot { margin-top: 2rem; }
-.closing .book-slot .button { margin-top: 0; }
 .site-footer .linklike { font: inherit; color: var(--ocean); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 .site-footer__row > a:not(.button), .site-footer__row > .linklike { white-space: nowrap; }
 .site-footer__brand { margin-bottom: 1.5rem; }

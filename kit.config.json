@@ -12,7 +12,6 @@
   },
   "booking": {
     "url": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true",
-    "button": "google",
     "label": "Book a call"
   },
   "posthog": {
