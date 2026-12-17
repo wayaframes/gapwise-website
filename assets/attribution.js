@@ -15,7 +15,7 @@
  * payment.url). Do not edit by hand.
  * ------------------------------------------------------------------ */
 var SITE_CONFIG = {
-  BOOKING_URL: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ13zI0KzS1G6w1dsvMrgZ2a-RIdBd2OoTkei-ESkUsRDbGc-vluOXRKlP6QI1Dwrj0Nc-JU0v-1?gv=true',
+  BOOKING_URL: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ3YbMzm4ceZvQwX482FLRgIF0UbLD-hpCDFNe8XJ-K1ild1nMCSq6Sm72P-324Zd3YV7M2raDTd?gv=true',
   PAYMENT_URL: ''
 };
 /* ---------------------------- end CONFIG --------------------------- */
